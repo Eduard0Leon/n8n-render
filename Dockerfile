@@ -1,2 +1,2 @@
-FROM n8nio/n8n:1.38.0
+FROM n8nio/n8n:2.18.7
 EXPOSE 5678
